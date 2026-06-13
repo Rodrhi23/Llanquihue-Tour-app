@@ -1,0 +1,5 @@
+Ruta Gastronomica; Frutillar;25000
+Paseo Lacustre; Llanquihue;15000
+Excursion Cultural; Ancud;35000
+Tour Personalizado; Castro;45000
+Sendero Volcan; Puerto Varas;30000
